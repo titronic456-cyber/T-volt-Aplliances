@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> T VoltHome Appliances — Electronics & Home Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">⚡</span>
+        <span> T VoltHome Appliances</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#appliances">Appliances</a>
+        <a href="#order-section">Order via Email</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Reliable Home &amp; Kitchen Appliances</h1>
+      <p>Browse our featured electronics, check prices, and submit your order straight to our inbox.</p>
+      <a href="#appliances" class="btn btn-primary">Shop Appliances</a>
+    </div>
+  </section>
+<main id="appliances" class="container section">
+    <div class="section-header">
+      <h2 class="section-title">Featured Appliances &amp; Electronics</h2>
+      <div id="category-filters" class="category-filters">
+        <button type="button" class="filter-btn active" data-category="all">All Items</button>
+        <button type="button" class="filter-btn" data-category="kitchen">Kitchen &amp; Cookers</button>
+        <button type="button" class="filter-btn" data-category="water-heating">Water Heaters</button>
+        <button type="button" class="filter-btn" data-category="lighting-power">Bulbs &amp; Sockets</button>
+        <button type="button" class="filter-btn" data-category="accessories">Computer &amp; Home</button>
+      </div>
+    </div>
+
+    <div id="product-grid" class="product-grid">
+      <!-- Products are rendered by script.js -->
+    </div>
+  </main>
+
+  <section id="order-section" class="order-section">
+    <div class="container">
+      <h2 class="section-title">Place an Order via Email</h2>
+      <p class="section-subtitle">
+        Select an appliance above or choose one below. Submitting opens your email client with your order details ready to send.
+      </p>
+
+      <form id="order-form" class="order-form">
+        <div class="form-group">
+          <label for="product-select">Appliance &amp; Price</label>
+          <select id="product-select" name="product" required></select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="quantity-input">Quantity</label>
+            <input id="quantity-input" name="quantity" type="number" min="1" max="50" value="1" required />
+          </div>
+
+          <div class="form-group">
+            <label for="buyer-name">Your Full Name</label>
+            <input id="buyer-name" name="buyerName" type="text" placeholder="Jane Doe" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="buyer-email">Your Email Address</label>
+            <input id="buyer-email" name="buyerEmail" type="email" placeholder="jane@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="buyer-phone">Phone / Delivery Location</label>
+            <input id="buyer-phone" name="buyerLocation" type="text" placeholder="+254 700 000 000, Nairobi" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="order-notes">Delivery Notes (Optional)</label>
+          <textarea id="order-notes" name="notes" rows="3" placeholder="Preferred delivery day, apartment/floor, or questions..."></textarea>
+        </div>
+
+        <div class="order-summary" id="order-summary">
+          Estimated Total: <strong>$0.00</strong>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Send Order via Email</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 T VoltHome Appliances. All rights reserved.</p>
+    </div>
+  </footer> 
+
+  <script src="script.js"></script>
+</body>
+</html>
